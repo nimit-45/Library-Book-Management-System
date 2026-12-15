@@ -1,0 +1,12 @@
+# Compiled Java files
+*.class
+out/
+
+# Local database
+*.db
+
+# VS Code settings
+.vscode/
+
+# Temporary files
+*.log
